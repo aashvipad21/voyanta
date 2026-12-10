@@ -162,4 +162,4 @@ React 19, Vite, React Router, Google Maps · Node 20, Express, Zod, helmet, expr
 
 ---
 
-Started at the **Breach 2026 Hackathon** (3-day event) and extended afterwards.
+Started at a **hackathon** (3-day event) and extended afterwards.
