@@ -2,19 +2,7 @@
 
 **A collaborative AI trip planner that checks the AI's itinerary against hard rules and repairs it.** A group votes and wishlists places, and Voyanta turns that into a day-by-day plan that only uses real places, respects opening times and travel time, and fits the budget.
 
-<!-- Replace <owner>/<repo> once the repo is on GitHub:
-[![CI](https://github.com/<owner>/<repo>/actions/workflows/ci.yml/badge.svg)](https://github.com/<owner>/<repo>/actions/workflows/ci.yml)
--->
-
 **Live demo:** https://voyanta-beta.vercel.app
-
-**Study guide:** [docs/](docs/README.md) — the whole project explained from scratch (architecture, AI pipeline, backend, database, frontend, deployment, interview Q&A).
-
-<!-- Screenshots / GIF: put files in docs/ and uncomment
-![Trip dashboard](docs/dashboard.png)
-![Itinerary with planner checks](docs/itinerary.png)
-![Group voting](docs/voting.gif)
--->
 
 ---
 
@@ -168,23 +156,10 @@ Known limitations:
 | `npm run format` | Prettier |
 | `npm --prefix server run eval` | Prints the call count and cost estimate. Add `-- --live` to run against OpenAI, or `-- --mock` to try the harness for free. |
 
-CI (GitHub Actions) installs, lints, tests and builds the client on every push and pull request.
-
 ## Tech stack
 
-React 19, Vite, React Router, Google Maps · Node 20, Express, Zod, helmet, express-rate-limit · Supabase (Postgres, Auth, RLS) · OpenAI `gpt-4o-mini` · Jest, Supertest, ESLint, Prettier, GitHub Actions · Vercel + Railway
-
-## My contributions
-
-<!-- Fill this in: what you built during the hackathon and what you added afterwards. For example:
-- Built the ... during the Breach 2026 hackathon (3-day team project)
-- Added authentication and trip-level authorisation to the API ...
-- Designed the itinerary validator and repair loop ...
-- Built the eval harness and measured ...
--->
-
-_To be written._
+React 19, Vite, React Router, Google Maps · Node 20, Express, Zod, helmet, express-rate-limit · Supabase (Postgres, Auth, RLS) · OpenAI `gpt-4o-mini` · Jest, Supertest, ESLint, Prettier · Vercel + Railway
 
 ---
 
-Started at the **Breach 2026 Hackathon** (3-day event) as a team project and extended afterwards.
+Started at the **Breach 2026 Hackathon** (3-day event) and extended afterwards.
